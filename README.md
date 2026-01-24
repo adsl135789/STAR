@@ -35,11 +35,14 @@ Please stay tuned for updates.
 If you find this work useful, please consider citing our paper:
 
 ```bibtex
-@inproceedings{hsu2026star,
-  title     = {STAR: Semantic Table Representation with Header-Aware Clustering and Adaptive Weighted Fusion for Table Retrieval},
-  author    = {Hsu, Shui-Hsiang and Chou, Tsung-Hsiang and Yu, Chen-Jui and Fan, Yao-Chung},
-  booktitle = {Proceedings of The Web Conference (WWW)},
-  year      = {2026}
+@misc{hsu2026starsemantictablerepresentation,
+      title={STAR: Semantic Table Representation with Header-Aware Clustering and Adaptive Weighted Fusion}, 
+      author={Shui-Hsiang Hsu and Tsung-Hsiang Chou and Chen-Jui Yu and Yao-Chung Fan},
+      year={2026},
+      eprint={2601.15860},
+      archivePrefix={arXiv},
+      primaryClass={cs.IR},
+      url={https://arxiv.org/abs/2601.15860}, 
 }
 ```
 ## Contact
