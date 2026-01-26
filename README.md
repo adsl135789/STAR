@@ -104,8 +104,8 @@ If you find this work useful, please cite:
       url={https://arxiv.org/abs/2601.15860}, 
 }
 ```
-Acknowledgments
+## Acknowledgments
 This research was supported by NSTC 114-2634-F-005-002 (Smart Sustainable New Agriculture Research Center, SMARTer), project no. 112-2221-E-005-075-MY3, and Delta Research Center.
 
-License
+## License
 This project is licensed under the CC BY 4.0 License.
